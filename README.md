@@ -69,3 +69,10 @@ No VS Code, abra **`src/main/java/br/com/urnacidada/urna_swing/Main.java`** e cl
 A urna estará pronta para iniciar uma simulação. Emita a zerésima, vote para deputado e presidente e confira a apuração.
 
 **Observação:** se fechar o terminal do backend, será necessário configurar as quatro variáveis novamente antes de executar o Spring Boot. Não é preciso baixar as dependências ou criar o Firebase outra vez.
+
+
+### 8. INTEGRANTES 
+- Pedro Henrique Oliveira do Nascimento
+- Saulo Rafael
+- Andrei Kevin 
+- Paulo Henrique Leal
