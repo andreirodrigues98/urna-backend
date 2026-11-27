@@ -72,7 +72,7 @@ A urna estará pronta para iniciar uma simulação. Emita a zerésima, vote para
 
 
 ### 8. INTEGRANTES 
-- Pedro Henrique Oliveira do Nascimento
-- Saulo Rafael
-- Andrei Kevin Rodrigues Bispo
-- Paulo Henrique Leal
+- Pedro Henrique Oliveira do Nascimento - RA 2250100010
+- Saulo Rafael - RA 2250103341
+- Andrei Kevin Rodrigues Bispo - RA 2250110513
+- Paulo Henrique Leal - RA 2250100092
