@@ -74,5 +74,5 @@ A urna estará pronta para iniciar uma simulação. Emita a zerésima, vote para
 ### 8. INTEGRANTES 
 - Pedro Henrique Oliveira do Nascimento
 - Saulo Rafael
-- Andrei Kevin 
+- Andrei Kevin Rodrigues Bispo
 - Paulo Henrique Leal
